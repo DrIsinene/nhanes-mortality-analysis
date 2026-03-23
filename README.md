@@ -1,22 +1,19 @@
 # nhanes-mortality-analysis
-# NHANES Survival Analysis
+# Mortality Risk Prediction: A Comparative Modeling Study
 
 ## Overview
-This project explores predictors of mortality using survival analysis techniques.
+This project evaluates statistical and machine learning models to predict 9-year mortality using NHANES data.
 
-## Dataset
-NHANES linked mortality dataset.
+## Models Compared
+- Logistic Regression (AUC: 0.825)
+- k-Nearest Neighbors (AUC: 0.790)
+- Decision Tree (CART) (AUC: 0.751)
+- Random Forest (AUC: 0.830)
 
-## Methods
-- Kaplan-Meier curves
-- Cox proportional hazards model
-- Logistic regression
 
-## Tools
-R / Python, survival, tidyverse
+## Key Insight
+While Random Forest achieved the highest AUC, logistic regression provided strong interpretability with competitive performance. Model performance varied significantly depending on classification thresholds, highlighting the importance of sensitivity-specificity trade-offs in clinical prediction.
 
-## Key Findings
-Age, smoking, and comorbidities were strong predictors of mortality risk.
 
 ## Author
 Isinene Onoabhagbe
